@@ -4,7 +4,7 @@ public class Day1 : IDay
 {
     public int Puzzle1()
     {
-        var input = Helpers.GetPuzzleInput("Day1/puzzle1.txt");
+        var input = Helpers.GetDay1PuzzleInput("Day1/puzzle1.txt");
         
         var highestNumbers = input.GroupBy(x => x)
             .OrderByDescending(x => x.Count())
@@ -18,7 +18,7 @@ public class Day1 : IDay
 
     public int Puzzle2()
     {
-        var input = Helpers.GetPuzzleInput("Day1/puzzle1.txt");
+        var input = Helpers.GetDay1PuzzleInput("Day1/puzzle1.txt");
         
         var lowestNumbers = input.GroupBy(x => x)
             .OrderBy(x => x.Count())
