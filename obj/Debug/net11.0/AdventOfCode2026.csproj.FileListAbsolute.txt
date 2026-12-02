@@ -1,0 +1,17 @@
+C:\Users\steps\source\repos\AoC2026\AdventOfCode2026\bin\Debug\net11.0\AdventOfCode2026.exe
+C:\Users\steps\source\repos\AoC2026\AdventOfCode2026\bin\Debug\net11.0\AdventOfCode2026.deps.json
+C:\Users\steps\source\repos\AoC2026\AdventOfCode2026\bin\Debug\net11.0\AdventOfCode2026.runtimeconfig.json
+C:\Users\steps\source\repos\AoC2026\AdventOfCode2026\bin\Debug\net11.0\AdventOfCode2026.runtimeconfig.dev.json
+C:\Users\steps\source\repos\AoC2026\AdventOfCode2026\bin\Debug\net11.0\AdventOfCode2026.dll
+C:\Users\steps\source\repos\AoC2026\AdventOfCode2026\bin\Debug\net11.0\AdventOfCode2026.pdb
+C:\Users\steps\source\repos\AoC2026\AdventOfCode2026\obj\Debug\net11.0\AdventOfCode2026.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\steps\source\repos\AoC2026\AdventOfCode2026\obj\Debug\net11.0\AdventOfCode2026.AssemblyInfoInputs.cache
+C:\Users\steps\source\repos\AoC2026\AdventOfCode2026\obj\Debug\net11.0\AdventOfCode2026.AssemblyInfo.cs
+C:\Users\steps\source\repos\AoC2026\AdventOfCode2026\obj\Debug\net11.0\AdventOfCode2026.csproj.CoreCompileInputs.cache
+C:\Users\steps\source\repos\AoC2026\AdventOfCode2026\obj\Debug\net11.0\AdventOfCode2026.dll
+C:\Users\steps\source\repos\AoC2026\AdventOfCode2026\obj\Debug\net11.0\refint\AdventOfCode2026.dll
+C:\Users\steps\source\repos\AoC2026\AdventOfCode2026\obj\Debug\net11.0\AdventOfCode2026.pdb
+C:\Users\steps\source\repos\AoC2026\AdventOfCode2026\obj\Debug\net11.0\AdventOfCode2026.genruntimeconfig.cache
+C:\Users\steps\source\repos\AoC2026\AdventOfCode2026\obj\Debug\net11.0\ref\AdventOfCode2026.dll
+C:\Users\steps\source\repos\AoC2026\AdventOfCode2026\obj\Debug\net11.0\AdventOf.380E03F5.Up2Date
+C:\Users\steps\source\repos\AoC2026\AdventOfCode2026\bin\Debug\net11.0\Day1\puzzle1.txt
